@@ -1,3 +1,4 @@
 ﻿2026-04-07 — Session 1: initialize repository and workspace layout
 2026-04-09 — Session 2: align workspace packages
 2026-04-11 — Session 3: web app shell and navigation
+2026-04-14 — Session 4: API service baseline
