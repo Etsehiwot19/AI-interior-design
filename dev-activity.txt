@@ -2,3 +2,4 @@
 2026-04-09 — Session 2: align workspace packages
 2026-04-11 — Session 3: web app shell and navigation
 2026-04-14 — Session 4: API service baseline
+2026-04-16 — Session 5: shared UI package
