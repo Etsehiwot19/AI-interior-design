@@ -7,3 +7,4 @@
 2026-04-21 — Session 7: dashboard layout polish
 2026-04-23 — Session 8: environment and secrets documentation
 2026-04-25 — Session 9: dashboard pages scaffold
+2026-04-28 — Session 10: admin section structure
