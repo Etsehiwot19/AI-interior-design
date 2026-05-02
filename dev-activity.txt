@@ -9,3 +9,4 @@
 2026-04-25 — Session 9: dashboard pages scaffold
 2026-04-28 — Session 10: admin section structure
 2026-04-30 — Session 11: dependency lockfile sync
+2026-05-02 — Session 12: prepare for GitHub publish
